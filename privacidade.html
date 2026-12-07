@@ -1,10 +1,165 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Budget · Privacidade</title>
-<style>body{margin:0;background:#000;color:#f2f2f2;font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif}main{max-width:720px;margin:0 auto;padding:48px 20px}h1{font-size:32px}h2{font-size:19px;margin-top:28px}p,li{color:#cfcfcf}a{color:#c6ff00}</style></head>
-<body><main><h1>Política de privacidade do Budget</h1><p>Última atualização: 1 de dezembro de 2026.</p>
-<h2>O que o Budget acessa</h2><p>Quando você entra com a sua conta Google, o Budget pede acesso apenas aos arquivos do Google Drive que o próprio app cria ou que você abre com ele (permissão <i>drive.file</i>), e ao seu e-mail para identificar a conta. O app não vê os outros arquivos do seu Drive.</p>
-<h2>Onde ficam os seus dados</h2><p>Com o login Google, o Budget cria a pasta <b>Budget</b> no seu Drive. As planilhas recebem o nome de exibição da sua conta e o ano. Lançamentos e categorias ficam na planilha. Metas, caixinhas, informações de cartão e preferências do aplicativo ficam em arquivos separados na subpasta <b>Dados do aplicativo</b>. Cada aparelho pode manter uma cópia local para uso sem internet. Ao atualizar uma planilha antiga, a aba técnica pode conservar a cópia anterior. Conexões por Apps Script continuam usando a planilha para esses dados. O Budget não tem servidor próprio e não envia seus dados financeiros para ninguém.</p>
-<h2>O que não fazemos</h2><ul><li>Não vendemos nem compartilhamos dados com terceiros.</li><li>Não usamos seus dados para publicidade.</li><li>Não guardamos senhas: o login é feito pelo próprio Google.</li></ul>
-<h2>Uso dos dados do Google</h2><p>O uso de informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
-<h2>Como apagar</h2><p>Você pode mover a planilha para a lixeira pelo menu do Budget. Para apagar também os dados internos, remova os arquivos correspondentes de <b>Budget / Dados do aplicativo</b> no Drive e esvazie a lixeira se quiser excluí-los definitivamente. Você pode retirar o acesso do Budget em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Desinstalar o app apaga a cópia do aparelho.</p>
-<h2>Contato</h2><p>Dúvidas: abra um pedido em <a href="https://github.com/hikaik/budget-instaladores/issues">github.com/hikaik/budget-instaladores/issues</a>.</p>
-<p><a href="index.html">Voltar</a></p></main></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidade · Budget</title>
+<meta name="description" content="Como o aplicativo Budget acessa, usa, armazena e protege os dados da sua conta Google e as suas informações financeiras.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://hikaik.github.io/budget-instaladores/privacidade.html">
+<meta name="theme-color" content="#0E110F">
+<link rel="icon" type="image/png" href="assets/budget-icone.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="envelope">
+    <a class="marca" href="./" aria-label="Budget, página inicial"><img src="assets/budget-logo.png" alt="Budget" width="103" height="30"></a>
+    <nav aria-label="Páginas">
+      <a href="./">Início</a>
+      <a href="termos.html">Termos de uso</a>
+      <a href="suporte.html">Suporte</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="envelope documento">
+  <span class="rotulo">Budget</span>
+  <h1>Política de privacidade do Budget</h1>
+  <p class="cinza">Última atualização: 7 de dezembro de 2026 · Vale para o Budget 4.4 no Android, no Windows e no macOS.</p>
+
+  <p>Esta política explica quais dados o aplicativo <b>Budget</b> acessa, para que os usa, onde ficam guardados e como você pode apagá-los. O Budget é um aplicativo de organização financeira pessoal integrado ao Google Sheets. Ele não tem servidor próprio: os seus dados ficam no seu Google Drive e no seu aparelho.</p>
+
+  <nav aria-label="Índice">
+    <ol class="indice">
+      <li><a href="#responsavel">Responsável e contato</a></li>
+      <li><a href="#dados-google">Dados da conta Google</a></li>
+      <li><a href="#dados-financeiros">Dados financeiros</a></li>
+      <li><a href="#finalidade">Finalidade</a></li>
+      <li><a href="#permissoes">Permissões e justificativas</a></li>
+      <li><a href="#drive-sheets">Google Drive e Google Sheets</a></li>
+      <li><a href="#armazenamento">Armazenamento local e remoto</a></li>
+      <li><a href="#auxiliares">Arquivos auxiliares e metadados</a></li>
+      <li><a href="#protecao">Proteção das informações</a></li>
+      <li><a href="#compartilhamento">Compartilhamento</a></li>
+      <li><a href="#terceiros">Serviços de terceiros</a></li>
+      <li><a href="#retencao">Retenção</a></li>
+      <li><a href="#exclusao">Exclusão, saída e revogação</a></li>
+      <li><a href="#direitos">Seus direitos e LGPD</a></li>
+      <li><a href="#google-policy">Política de dados do Google</a></li>
+      <li><a href="#alteracoes">Alterações desta política</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="responsavel">1. Responsável e contato</h2>
+  <p>O Budget é desenvolvido e mantido por um desenvolvedor independente, identificado no GitHub como <b>hikaik</b>, que é o responsável por este aplicativo e por esta política. Para dúvidas, pedidos sobre dados ou suporte, use o canal indicado em <a href="#contato">Contato</a>.</p>
+
+  <h2 id="dados-google">2. Dados da conta Google que o Budget acessa</h2>
+  <ul>
+    <li><b>Nome de exibição e e-mail da conta</b>, lidos pelo Google Drive, para mostrar qual conta está conectada, dar nome às planilhas criadas e conferir quem é o dono de uma planilha.</li>
+    <li><b>Arquivos criados ou abertos com o Budget</b>: a pasta Budget, as planilhas financeiras e os arquivos de dados do app.</li>
+    <li><b>Planilhas que você conecta pelo link</b>, inclusive planilhas que outra pessoa compartilhou com você.</li>
+    <li><b>Lista de compartilhamento de uma planilha do Budget</b> (nomes e e-mails das pessoas com acesso), somente quando você converte uma planilha para o modelo novo, para mostrar com quem ela está compartilhada e, se você confirmar, repetir o mesmo acesso na planilha nova, sem enviar e-mail a essas pessoas.</li>
+  </ul>
+  <p>O Budget <b>não</b> acessa Gmail, contatos, agenda, fotos, localização nem os demais arquivos do seu Drive, e nunca recebe a sua senha do Google.</p>
+
+  <h2 id="dados-financeiros">3. Dados financeiros que você insere</h2>
+  <p>Receitas, gastos, categorias, valores previstos, contas, cartões (nome, cor, dia de fechamento e vencimento e limites que você informar), parcelas, empréstimos, valores a receber de outras pessoas e os nomes que você der a elas, assinaturas, metas, reservas, caixinhas e preferências do app. O Budget não pede nem guarda número de cartão, senha bancária ou acesso ao seu banco. Uma fatura em PDF que você escolha importar é lida no próprio aparelho; o arquivo PDF não é enviado para lugar nenhum pelo Budget.</p>
+
+  <h2 id="finalidade">4. Para que os dados são usados</h2>
+  <p>Exclusivamente para as funções do app que você vê na tela: registrar e mostrar suas finanças, calcular saldos, orçamentos, faturas e metas, sincronizar entre os seus aparelhos pela sua planilha e lembrar vencimentos de cartão por notificações do próprio aparelho. Os dados não são usados para publicidade, perfis de crédito, venda de dados nem para treinar modelos de inteligência artificial. O Budget não tem recursos de inteligência artificial.</p>
+
+  <h2 id="permissoes">5. Permissões do Google e justificativas</h2>
+  <div class="rolagem">
+  <table class="tabela">
+    <thead><tr><th scope="col">Permissão</th><th scope="col">Justificativa</th></tr></thead>
+    <tbody>
+      <tr><td><code>https://www.googleapis.com/auth/drive.file</code></td><td>Criar e manter a pasta Budget, as planilhas e os arquivos de dados do app, e ler o nome e o e-mail da conta conectada. Só alcança arquivos criados pelo Budget ou abertos por você com ele. Não dá acesso irrestrito ao Drive.</td></tr>
+      <tr><td><code>https://www.googleapis.com/auth/spreadsheets</code></td><td>Abrir e atualizar uma planilha financeira que você conecta pelo link, como uma planilha compartilhada com você por outra conta, que a permissão anterior não alcança. Pela definição do Google, essa permissão se aplica às planilhas da conta; o Budget só abre as planilhas conectadas por você e não lista, procura nem lê outras planilhas.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>No Android, ao conectar uma planilha pelo link, o Google pode mostrar uma tela própria para você autorizar aquele arquivo específico.</p>
+
+  <h2 id="drive-sheets">6. Integração com o Google Drive e o Google Sheets</h2>
+  <p>Ao entrar com Google, o Budget cria no seu Drive a pasta <b>Budget</b>. A planilha de cada ano recebe o nome de exibição da sua conta e o ano. Lançamentos e categorias ficam na planilha, que você pode abrir e editar no Google Sheets. Você pode ter mais de uma planilha (por exemplo, uma por ano) e trocar entre elas no app. O Budget também pode criar a planilha do ano seguinte, converter uma planilha antiga para o modelo atual e trazer categorias de uma planilha anterior, sempre a seu pedido. A planilha antiga não é alterada ao trazer categorias dela.</p>
+  <p>Como alternativa ao login Google, o app também aceita uma conexão por um script do Google Apps Script instalado por você na sua própria planilha. Nesse caso, o app conversa com o endereço do seu script usando o código de conexão que você colou, e os dados continuam na sua planilha.</p>
+
+  <h2 id="armazenamento">7. Armazenamento local e remoto</h2>
+  <ul>
+    <li><b>Remoto:</b> somente na sua conta Google (planilhas e arquivos da pasta Budget no seu Drive), sob as regras de segurança e privacidade do Google. O Budget não mantém cópia dos seus dados em servidores próprios ou de terceiros.</li>
+    <li><b>Local:</b> cada aparelho guarda uma cópia dos dados para funcionar sem internet, a fila de lançamentos ainda não enviados, a planilha escolhida, os links de planilhas conectadas e as preferências do app.</li>
+  </ul>
+
+  <h2 id="auxiliares">8. Arquivos auxiliares e metadados</h2>
+  <p>Metas, caixinhas, informações de cartão e preferências ficam em arquivos de dados (formato JSON) na subpasta <b>Budget / Dados do aplicativo</b>. O Budget marca suas pastas e planilhas com propriedades internas do Drive para reconhecê-las depois. Ao converter uma planilha antiga, uma aba técnica pode conservar a cópia anterior dos dados. Conexões por Apps Script guardam esses dados na própria planilha.</p>
+
+  <h2 id="protecao">9. Proteção das informações e credenciais</h2>
+  <ul>
+    <li>O login é feito na tela do Google. O Budget recebe uma autorização de acesso, não a sua senha.</li>
+    <li>Toda a comunicação com o Google acontece por conexão HTTPS.</li>
+    <li><b>Android:</b> a autorização é gerenciada pelo Google Play Services no aparelho.</li>
+    <li><b>Windows:</b> a autorização fica no cofre de credenciais do Windows da sua conta de usuário.</li>
+    <li><b>macOS:</b> a autorização fica num arquivo na pasta de suporte do Budget, com permissão de leitura restrita ao seu usuário do Mac.</li>
+  </ul>
+  <p>A cópia local dos dados financeiros fica no armazenamento do app no aparelho e depende da proteção do próprio aparelho (bloqueio de tela, conta de usuário). Nenhum método de armazenamento é totalmente imune a falhas; mantenha seu aparelho e sua conta Google protegidos.</p>
+
+  <h2 id="compartilhamento">10. Compartilhamento de dados</h2>
+  <p>O Budget não vende, não aluga e não compartilha seus dados com terceiros, e ninguém além de você lê os seus dados financeiros. Os dados só são transmitidos entre o seu aparelho e a sua conta Google. Uma planilha só é compartilhada com outras pessoas se você a compartilhar pelo Google ou confirmar, na conversão de modelo, a repetição do compartilhamento que ela já tinha.</p>
+
+  <h2 id="terceiros">11. Serviços de terceiros</h2>
+  <ul>
+    <li><b>Google</b> (login, Google Drive e Google Sheets): onde seus dados ficam. Veja a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
+    <li><b>Banco Central do Brasil</b>: o app consulta a série pública da taxa CDI para calcular rendimentos. A consulta envia apenas um intervalo de datas, nenhum dado seu.</li>
+    <li><b>GitHub</b>: o app consulta a página pública de versões para saber se há atualização, e os instaladores são baixados de lá. Como em qualquer acesso à internet, esses serviços recebem dados técnicos da conexão, como o endereço IP.</li>
+  </ul>
+  <p>O Budget não usa serviços de analytics, de publicidade, de relatórios de falhas nem de inteligência artificial.</p>
+
+  <h2 id="retencao">12. Retenção</h2>
+  <p>Seus dados ficam na sua conta Google enquanto você os mantiver lá, e no aparelho enquanto o app estiver instalado. O responsável pelo Budget não guarda cópia deles.</p>
+
+  <h2 id="exclusao">13. Exclusão, saída da conta e revogação</h2>
+  <p>Cada ação tem um efeito diferente:</p>
+  <div class="rolagem">
+  <table class="tabela">
+    <thead><tr><th scope="col">Ação</th><th scope="col">O que acontece</th></tr></thead>
+    <tbody>
+      <tr><td><b>Desinstalar o app</b></td><td>No Android, apaga a cópia local e a autorização guardadas pelo app. No Windows e no macOS, o desinstalador remove o programa, mas a cópia local, as preferências e a autorização podem continuar na pasta do seu usuário (no Windows, a autorização fica no Gerenciador de Credenciais); para removê-las, use <b>Sair</b> no app antes de desinstalar. Lançamentos ainda na fila, sem internet, se perdem. A planilha e os arquivos no Drive continuam lá.</td></tr>
+      <tr><td><b>Sair da conta no app</b></td><td>O app esquece a autorização guardada no aparelho e para de acessar o Drive. A permissão concedida ao Budget na sua conta Google continua registrada até você revogá-la, e os arquivos no Drive não mudam.</td></tr>
+      <tr><td><b>Revogar as permissões do Google</b></td><td>Em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, escolha Budget e remova o acesso. O Budget deixa de acessar sua conta em todos os aparelhos. Os arquivos no Drive não são apagados.</td></tr>
+      <tr><td><b>Desvincular ou trocar de planilha</b></td><td>O app deixa de usar aquela planilha no aparelho; a planilha continua no seu Drive, sem alteração.</td></tr>
+      <tr><td><b>Mover a planilha para a lixeira pelo app</b></td><td>Pelo menu do Budget, a planilha vai para a lixeira do Google Drive, de onde pode ser restaurada até ser excluída de vez.</td></tr>
+      <tr><td><b>Excluir os arquivos financeiros do Drive</b></td><td>Apague a pasta <b>Budget</b> (com a subpasta Dados do aplicativo) no Google Drive e esvazie a lixeira para excluir os dados de forma definitiva. Planilhas que estavam compartilhadas também deixam de ficar disponíveis para quem tinha acesso.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="direitos">14. Seus direitos e a LGPD</h2>
+  <p>Pela Lei Geral de Proteção de Dados (Lei 13.709/2018), você pode pedir confirmação e acesso aos dados, correção, eliminação, informações sobre compartilhamento e revogação do consentimento. Como o Budget guarda seus dados na sua própria conta Google e no seu aparelho, você mesmo pode ver, corrigir, exportar e apagar tudo diretamente na planilha, no Google Drive e no app. O tratamento se baseia no seu consentimento, dado ao entrar com Google, e na execução do serviço que você pediu ao usar o app. Para qualquer pedido, use o canal de <a href="#contato">contato</a>. Você também pode procurar a Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+  <h2 id="google-policy">15. Política de Dados do Usuário dos Serviços de API do Google</h2>
+  <p class="aviso">O uso e a transferência, pelo Budget, de informações recebidas das APIs do Google para qualquer outro aplicativo seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a> (Google API Services User Data Policy), incluindo os requisitos de uso limitado (Limited Use).</p>
+  <p>Na prática: os dados do Google são usados apenas para oferecer as funções visíveis do Budget; não são transferidos a terceiros; não são usados para publicidade, para avaliar crédito nem para treinar modelos de inteligência artificial; e não são lidos por pessoas. Veja também os <a href="https://developers.google.com/terms">Termos de Serviço das APIs do Google</a>.</p>
+
+  <h2 id="alteracoes">16. Alterações desta política</h2>
+  <p>Se o Budget passar a tratar dados de outra forma, esta página será atualizada antes, com nova data no topo. Mudanças relevantes também serão indicadas nas notas da versão do app.</p>
+
+  <h2 id="contato">17. Contato</h2>
+  <p>Abra um pedido em <a href="https://github.com/hikaik/budget-instaladores/issues">github.com/hikaik/budget-instaladores/issues</a> (requer uma conta gratuita do GitHub). Não publique dados financeiros, e-mails ou links de planilhas no pedido. Veja também a página de <a href="suporte.html">suporte e contato</a>.</p>
+</main>
+
+<footer>
+  <div class="envelope">
+    <span>Budget · aplicativo independente de finanças pessoais</span>
+    <nav aria-label="Rodapé">
+      <a href="privacidade.html">Política de privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+      <a href="suporte.html">Suporte e contato</a>
+      <a href="https://github.com/hikaik/budget-instaladores/releases/latest">Downloads oficiais</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
